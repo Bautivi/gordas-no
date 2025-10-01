@@ -1,0 +1,19 @@
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #fff1db;
+    -webkit-text-fill-color: #3b194a;
+    text-align: center;
+    margin-top: -32px;
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+label {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     letter-spacing: 1px;
+}
+
+#resultado img {
+    max-width: 200px;
+    max-height: 200px;
+}
